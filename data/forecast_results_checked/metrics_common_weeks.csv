@@ -1,0 +1,3 @@
+﻿scenario,model,MAE,RMSE,WAPE_percent
+общие проверочные недели,Naive (last week),233.727,321.76,13.248
+общие проверочные недели,Ridge (lags + calendar),211.152,246.407,11.969

@@ -1,0 +1,2 @@
+﻿run_id,created_at,start,cutoff,horizon,settings
+1d4627c96f47a233dfff,2026-12-02T11:50:19.489667+00:00,2017-01-02,2018-08-13,2,"{""alpha"": 20.0, ""cutoff"": ""2018-08-13"", ""horizon"": 2, ""lags"": [1, 2, 4, 8], ""method_version"": 1, ""min_positive_weeks"": 8, ""min_train_weeks"": 26, ""start"": ""2017-01-02"", ""test_origins"": 12}"

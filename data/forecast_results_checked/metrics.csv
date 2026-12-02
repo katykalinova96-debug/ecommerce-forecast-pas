@@ -1,0 +1,3 @@
+﻿model,MAE,RMSE,WAPE_percent
+Naive (last week),224.917,310.27,13.08
+Ridge (lags + calendar),223.637,257.905,13.006

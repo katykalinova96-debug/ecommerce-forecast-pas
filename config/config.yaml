@@ -1,0 +1,43 @@
+project:
+  name: ecommerce_forecast
+  timezone: America/Sao_Paulo
+
+database:
+  path: data/warehouse_work.db
+
+sources:
+  olist:
+    source_dir: data/source/olist
+    customers_file: data/olist_customers_dataset.csv
+  api_snapshot_dir: data/source/api
+  weather:
+    base_url: https://archive-api.open-meteo.com/v1/archive
+    start_date: "2016-09-01"
+    archive_delay_days: 6
+    cities:
+      - name: sao_paulo
+        latitude: -23.55
+        longitude: -46.63
+      - name: rio_de_janeiro
+        latitude: -22.91
+        longitude: -43.17
+  holidays:
+    base_url: https://date.nager.at/api/v3/PublicHolidays
+    country_code: BR
+    start_year: 2016
+
+pipeline:
+  retry_attempts: 3
+  backoff_factor: 2
+  timeout_seconds: 30
+
+forecast:
+  results_dir: data/forecast_categories
+  start: "2017-01-02"
+  cutoff: "2018-08-13"
+  horizon: 4
+  test_origins: 12
+  min_train_weeks: 26
+  min_positive_weeks: 8
+  alpha: 20.0
+  lags: [1, 2, 4, 8]

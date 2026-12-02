@@ -1,0 +1,433 @@
+﻿run_id,category,model,step,week_start,forecast
+1d4627c96f47a233dfff,agro_industry_and_commerce,Naive,1,2018-08-20,1.0
+1d4627c96f47a233dfff,agro_industry_and_commerce,Naive,2,2018-08-27,1.0
+1d4627c96f47a233dfff,agro_industry_and_commerce,Ridge,1,2018-08-20,3.3019354337426337
+1d4627c96f47a233dfff,agro_industry_and_commerce,Ridge,2,2018-08-27,3.738252410646667
+1d4627c96f47a233dfff,agro_industry_and_commerce,Ridge + календарь,1,2018-08-20,3.210525079845395
+1d4627c96f47a233dfff,agro_industry_and_commerce,Ridge + календарь,2,2018-08-27,3.5782018016322032
+1d4627c96f47a233dfff,air_conditioning,Naive,1,2018-08-20,4.0
+1d4627c96f47a233dfff,air_conditioning,Naive,2,2018-08-27,4.0
+1d4627c96f47a233dfff,air_conditioning,Ridge,1,2018-08-20,3.1574122641811133
+1d4627c96f47a233dfff,air_conditioning,Ridge,2,2018-08-27,2.3521034016527542
+1d4627c96f47a233dfff,air_conditioning,Ridge + календарь,1,2018-08-20,2.5955586859228106
+1d4627c96f47a233dfff,air_conditioning,Ridge + календарь,2,2018-08-27,1.5967458124802774
+1d4627c96f47a233dfff,art,Naive,1,2018-08-20,2.0
+1d4627c96f47a233dfff,art,Naive,2,2018-08-27,2.0
+1d4627c96f47a233dfff,art,Ridge,1,2018-08-20,4.3388903733371205
+1d4627c96f47a233dfff,art,Ridge,2,2018-08-27,3.8770882578910113
+1d4627c96f47a233dfff,art,Ridge + календарь,1,2018-08-20,3.6725255514915682
+1d4627c96f47a233dfff,art,Ridge + календарь,2,2018-08-27,2.955065886145851
+1d4627c96f47a233dfff,arts_and_craftmanship,Naive,1,2018-08-20,3.0
+1d4627c96f47a233dfff,arts_and_craftmanship,Naive,2,2018-08-27,3.0
+1d4627c96f47a233dfff,arts_and_craftmanship,Ridge,1,2018-08-20,5.547773731099934
+1d4627c96f47a233dfff,arts_and_craftmanship,Ridge,2,2018-08-27,4.676175465203152
+1d4627c96f47a233dfff,arts_and_craftmanship,Ridge + календарь,1,2018-08-20,5.347770818411681
+1d4627c96f47a233dfff,arts_and_craftmanship,Ridge + календарь,2,2018-08-27,4.58329581505778
+1d4627c96f47a233dfff,audio,Naive,1,2018-08-20,6.0
+1d4627c96f47a233dfff,audio,Naive,2,2018-08-27,6.0
+1d4627c96f47a233dfff,audio,Ridge,1,2018-08-20,4.842379776741494
+1d4627c96f47a233dfff,audio,Ridge,2,2018-08-27,5.231073213975311
+1d4627c96f47a233dfff,audio,Ridge + календарь,1,2018-08-20,4.272411734278388
+1d4627c96f47a233dfff,audio,Ridge + календарь,2,2018-08-27,4.512959549555116
+1d4627c96f47a233dfff,auto,Naive,1,2018-08-20,105.0
+1d4627c96f47a233dfff,auto,Naive,2,2018-08-27,105.0
+1d4627c96f47a233dfff,auto,Ridge,1,2018-08-20,100.73058714120148
+1d4627c96f47a233dfff,auto,Ridge,2,2018-08-27,93.62267431996725
+1d4627c96f47a233dfff,auto,Ridge + календарь,1,2018-08-20,99.53586199230614
+1d4627c96f47a233dfff,auto,Ridge + календарь,2,2018-08-27,92.76816550775936
+1d4627c96f47a233dfff,baby,Naive,1,2018-08-20,49.0
+1d4627c96f47a233dfff,baby,Naive,2,2018-08-27,49.0
+1d4627c96f47a233dfff,baby,Ridge,1,2018-08-20,52.51574442728249
+1d4627c96f47a233dfff,baby,Ridge,2,2018-08-27,54.019093674450296
+1d4627c96f47a233dfff,baby,Ridge + календарь,1,2018-08-20,53.176498533680544
+1d4627c96f47a233dfff,baby,Ridge + календарь,2,2018-08-27,55.256279365051014
+1d4627c96f47a233dfff,bed_bath_table,Naive,1,2018-08-20,212.0
+1d4627c96f47a233dfff,bed_bath_table,Naive,2,2018-08-27,212.0
+1d4627c96f47a233dfff,bed_bath_table,Ridge,1,2018-08-20,174.46011442530568
+1d4627c96f47a233dfff,bed_bath_table,Ridge,2,2018-08-27,162.44826103351068
+1d4627c96f47a233dfff,bed_bath_table,Ridge + календарь,1,2018-08-20,169.58744493813876
+1d4627c96f47a233dfff,bed_bath_table,Ridge + календарь,2,2018-08-27,155.06878661017754
+1d4627c96f47a233dfff,books_general_interest,Naive,1,2018-08-20,7.0
+1d4627c96f47a233dfff,books_general_interest,Naive,2,2018-08-27,7.0
+1d4627c96f47a233dfff,books_general_interest,Ridge,1,2018-08-20,8.613087435660121
+1d4627c96f47a233dfff,books_general_interest,Ridge,2,2018-08-27,7.104267417255357
+1d4627c96f47a233dfff,books_general_interest,Ridge + календарь,1,2018-08-20,7.75095945198257
+1d4627c96f47a233dfff,books_general_interest,Ridge + календарь,2,2018-08-27,6.287657303882736
+1d4627c96f47a233dfff,books_imported,Naive,1,2018-08-20,0.0
+1d4627c96f47a233dfff,books_imported,Naive,2,2018-08-27,0.0
+1d4627c96f47a233dfff,books_imported,Ridge,1,2018-08-20,1.0047268430425382
+1d4627c96f47a233dfff,books_imported,Ridge,2,2018-08-27,1.1604992987148597
+1d4627c96f47a233dfff,books_imported,Ridge + календарь,1,2018-08-20,0.9147896934527269
+1d4627c96f47a233dfff,books_imported,Ridge + календарь,2,2018-08-27,1.0995113298319008
+1d4627c96f47a233dfff,books_technical,Naive,1,2018-08-20,8.0
+1d4627c96f47a233dfff,books_technical,Naive,2,2018-08-27,8.0
+1d4627c96f47a233dfff,books_technical,Ridge,1,2018-08-20,7.412736846772887
+1d4627c96f47a233dfff,books_technical,Ridge,2,2018-08-27,7.024494316210886
+1d4627c96f47a233dfff,books_technical,Ridge + календарь,1,2018-08-20,6.661605522261101
+1d4627c96f47a233dfff,books_technical,Ridge + календарь,2,2018-08-27,6.1415295344258585
+1d4627c96f47a233dfff,cds_dvds_musicals,Naive,1,2018-08-20,0.0
+1d4627c96f47a233dfff,cds_dvds_musicals,Naive,2,2018-08-27,0.0
+1d4627c96f47a233dfff,cds_dvds_musicals,Ridge,1,2018-08-20,0.11117863814147025
+1d4627c96f47a233dfff,cds_dvds_musicals,Ridge,2,2018-08-27,0.1219945678215896
+1d4627c96f47a233dfff,cds_dvds_musicals,Ridge + календарь,1,2018-08-20,0.1780661398816316
+1d4627c96f47a233dfff,cds_dvds_musicals,Ridge + календарь,2,2018-08-27,0.20525541173908624
+1d4627c96f47a233dfff,christmas_supplies,Naive,1,2018-08-20,5.0
+1d4627c96f47a233dfff,christmas_supplies,Naive,2,2018-08-27,5.0
+1d4627c96f47a233dfff,christmas_supplies,Ridge,1,2018-08-20,3.411246571228481
+1d4627c96f47a233dfff,christmas_supplies,Ridge,2,2018-08-27,2.974327275026475
+1d4627c96f47a233dfff,christmas_supplies,Ridge + календарь,1,2018-08-20,2.633094258147533
+1d4627c96f47a233dfff,christmas_supplies,Ridge + календарь,2,2018-08-27,2.0830426941466107
+1d4627c96f47a233dfff,cine_photo,Naive,1,2018-08-20,3.0
+1d4627c96f47a233dfff,cine_photo,Naive,2,2018-08-27,3.0
+1d4627c96f47a233dfff,cine_photo,Ridge,1,2018-08-20,2.5183379234142884
+1d4627c96f47a233dfff,cine_photo,Ridge,2,2018-08-27,1.6368951698773286
+1d4627c96f47a233dfff,cine_photo,Ridge + календарь,1,2018-08-20,2.231552733703533
+1d4627c96f47a233dfff,cine_photo,Ridge + календарь,2,2018-08-27,1.2645853102472822
+1d4627c96f47a233dfff,computers,Naive,1,2018-08-20,1.0
+1d4627c96f47a233dfff,computers,Naive,2,2018-08-27,1.0
+1d4627c96f47a233dfff,computers,Ridge,1,2018-08-20,2.1830961132620077
+1d4627c96f47a233dfff,computers,Ridge,2,2018-08-27,2.467504139956826
+1d4627c96f47a233dfff,computers,Ridge + календарь,1,2018-08-20,3.9334716313533353
+1d4627c96f47a233dfff,computers,Ridge + календарь,2,2018-08-27,4.764986358369924
+1d4627c96f47a233dfff,computers_accessories,Naive,1,2018-08-20,124.0
+1d4627c96f47a233dfff,computers_accessories,Naive,2,2018-08-27,124.0
+1d4627c96f47a233dfff,computers_accessories,Ridge,1,2018-08-20,118.3583751405836
+1d4627c96f47a233dfff,computers_accessories,Ridge,2,2018-08-27,120.26091261198009
+1d4627c96f47a233dfff,computers_accessories,Ridge + календарь,1,2018-08-20,110.70448971301231
+1d4627c96f47a233dfff,computers_accessories,Ridge + календарь,2,2018-08-27,109.38133557114212
+1d4627c96f47a233dfff,consoles_games,Naive,1,2018-08-20,20.0
+1d4627c96f47a233dfff,consoles_games,Naive,2,2018-08-27,20.0
+1d4627c96f47a233dfff,consoles_games,Ridge,1,2018-08-20,15.755347621985637
+1d4627c96f47a233dfff,consoles_games,Ridge,2,2018-08-27,14.304539578075584
+1d4627c96f47a233dfff,consoles_games,Ridge + календарь,1,2018-08-20,17.44336195445355
+1d4627c96f47a233dfff,consoles_games,Ridge + календарь,2,2018-08-27,17.315083800855202
+1d4627c96f47a233dfff,construction_tools_construction,Naive,1,2018-08-20,58.0
+1d4627c96f47a233dfff,construction_tools_construction,Naive,2,2018-08-27,58.0
+1d4627c96f47a233dfff,construction_tools_construction,Ridge,1,2018-08-20,43.06559366012702
+1d4627c96f47a233dfff,construction_tools_construction,Ridge,2,2018-08-27,41.152324780003795
+1d4627c96f47a233dfff,construction_tools_construction,Ridge + календарь,1,2018-08-20,43.54365801584126
+1d4627c96f47a233dfff,construction_tools_construction,Ridge + календарь,2,2018-08-27,41.81418344432277
+1d4627c96f47a233dfff,construction_tools_lights,Naive,1,2018-08-20,12.0
+1d4627c96f47a233dfff,construction_tools_lights,Naive,2,2018-08-27,12.0
+1d4627c96f47a233dfff,construction_tools_lights,Ridge,1,2018-08-20,15.036610847831339
+1d4627c96f47a233dfff,construction_tools_lights,Ridge,2,2018-08-27,13.965223999437471
+1d4627c96f47a233dfff,construction_tools_lights,Ridge + календарь,1,2018-08-20,11.717338215996364
+1d4627c96f47a233dfff,construction_tools_lights,Ridge + календарь,2,2018-08-27,10.503760852167577
+1d4627c96f47a233dfff,construction_tools_safety,Naive,1,2018-08-20,8.0
+1d4627c96f47a233dfff,construction_tools_safety,Naive,2,2018-08-27,8.0
+1d4627c96f47a233dfff,construction_tools_safety,Ridge,1,2018-08-20,4.812612730549451
+1d4627c96f47a233dfff,construction_tools_safety,Ridge,2,2018-08-27,5.485000274167212
+1d4627c96f47a233dfff,construction_tools_safety,Ridge + календарь,1,2018-08-20,4.589793353936281
+1d4627c96f47a233dfff,construction_tools_safety,Ridge + календарь,2,2018-08-27,5.3949449296206025
+1d4627c96f47a233dfff,cool_stuff,Naive,1,2018-08-20,30.0
+1d4627c96f47a233dfff,cool_stuff,Naive,2,2018-08-27,30.0
+1d4627c96f47a233dfff,cool_stuff,Ridge,1,2018-08-20,36.2906178020618
+1d4627c96f47a233dfff,cool_stuff,Ridge,2,2018-08-27,37.69078917458003
+1d4627c96f47a233dfff,cool_stuff,Ridge + календарь,1,2018-08-20,37.58435448876867
+1d4627c96f47a233dfff,cool_stuff,Ridge + календарь,2,2018-08-27,39.32433285186562
+1d4627c96f47a233dfff,costruction_tools_garden,Naive,1,2018-08-20,4.0
+1d4627c96f47a233dfff,costruction_tools_garden,Naive,2,2018-08-27,4.0
+1d4627c96f47a233dfff,costruction_tools_garden,Ridge,1,2018-08-20,4.626755587288947
+1d4627c96f47a233dfff,costruction_tools_garden,Ridge,2,2018-08-27,5.149259842171396
+1d4627c96f47a233dfff,costruction_tools_garden,Ridge + календарь,1,2018-08-20,4.276530418371592
+1d4627c96f47a233dfff,costruction_tools_garden,Ridge + календарь,2,2018-08-27,4.959782189361564
+1d4627c96f47a233dfff,costruction_tools_tools,Naive,1,2018-08-20,6.0
+1d4627c96f47a233dfff,costruction_tools_tools,Naive,2,2018-08-27,6.0
+1d4627c96f47a233dfff,costruction_tools_tools,Ridge,1,2018-08-20,2.462848422383888
+1d4627c96f47a233dfff,costruction_tools_tools,Ridge,2,2018-08-27,3.065890821727244
+1d4627c96f47a233dfff,costruction_tools_tools,Ridge + календарь,1,2018-08-20,2.3610980753375244
+1d4627c96f47a233dfff,costruction_tools_tools,Ridge + календарь,2,2018-08-27,2.9733932907484704
+1d4627c96f47a233dfff,diapers_and_hygiene,Naive,1,2018-08-20,1.0
+1d4627c96f47a233dfff,diapers_and_hygiene,Naive,2,2018-08-27,1.0
+1d4627c96f47a233dfff,diapers_and_hygiene,Ridge,1,2018-08-20,1.1856460082981843
+1d4627c96f47a233dfff,diapers_and_hygiene,Ridge,2,2018-08-27,1.2936764070052895
+1d4627c96f47a233dfff,diapers_and_hygiene,Ridge + календарь,1,2018-08-20,0.9510889404640965
+1d4627c96f47a233dfff,diapers_and_hygiene,Ridge + календарь,2,2018-08-27,1.0475577407311145
+1d4627c96f47a233dfff,drinks,Naive,1,2018-08-20,9.0
+1d4627c96f47a233dfff,drinks,Naive,2,2018-08-27,9.0
+1d4627c96f47a233dfff,drinks,Ridge,1,2018-08-20,6.002405237289887
+1d4627c96f47a233dfff,drinks,Ridge,2,2018-08-27,5.927715902369649
+1d4627c96f47a233dfff,drinks,Ridge + календарь,1,2018-08-20,5.047396397107051
+1d4627c96f47a233dfff,drinks,Ridge + календарь,2,2018-08-27,4.564446027451371
+1d4627c96f47a233dfff,dvds_blu_ray,Naive,1,2018-08-20,0.0
+1d4627c96f47a233dfff,dvds_blu_ray,Naive,2,2018-08-27,0.0
+1d4627c96f47a233dfff,dvds_blu_ray,Ridge,1,2018-08-20,0.550242092391596
+1d4627c96f47a233dfff,dvds_blu_ray,Ridge,2,2018-08-27,0.6231643874897188
+1d4627c96f47a233dfff,dvds_blu_ray,Ridge + календарь,1,2018-08-20,0.555121409895696
+1d4627c96f47a233dfff,dvds_blu_ray,Ridge + календарь,2,2018-08-27,0.6394130159126828
+1d4627c96f47a233dfff,electronics,Naive,1,2018-08-20,27.0
+1d4627c96f47a233dfff,electronics,Naive,2,2018-08-27,27.0
+1d4627c96f47a233dfff,electronics,Ridge,1,2018-08-20,35.61569423276341
+1d4627c96f47a233dfff,electronics,Ridge,2,2018-08-27,35.49884944803321
+1d4627c96f47a233dfff,electronics,Ridge + календарь,1,2018-08-20,31.99256820405674
+1d4627c96f47a233dfff,electronics,Ridge + календарь,2,2018-08-27,30.77394463299781
+1d4627c96f47a233dfff,fashio_female_clothing,Naive,1,2018-08-20,0.0
+1d4627c96f47a233dfff,fashio_female_clothing,Naive,2,2018-08-27,0.0
+1d4627c96f47a233dfff,fashio_female_clothing,Ridge,1,2018-08-20,0.5902761828820693
+1d4627c96f47a233dfff,fashio_female_clothing,Ridge,2,2018-08-27,0.5720965160817184
+1d4627c96f47a233dfff,fashio_female_clothing,Ridge + календарь,1,2018-08-20,0.5547182201710337
+1d4627c96f47a233dfff,fashio_female_clothing,Ridge + календарь,2,2018-08-27,0.49808515501775036
+1d4627c96f47a233dfff,fashion_bags_accessories,Naive,1,2018-08-20,36.0
+1d4627c96f47a233dfff,fashion_bags_accessories,Naive,2,2018-08-27,36.0
+1d4627c96f47a233dfff,fashion_bags_accessories,Ridge,1,2018-08-20,28.90993211997352
+1d4627c96f47a233dfff,fashion_bags_accessories,Ridge,2,2018-08-27,25.800238713854675
+1d4627c96f47a233dfff,fashion_bags_accessories,Ridge + календарь,1,2018-08-20,28.105649980990847
+1d4627c96f47a233dfff,fashion_bags_accessories,Ridge + календарь,2,2018-08-27,24.92008089472556
+1d4627c96f47a233dfff,fashion_childrens_clothes,Naive,1,2018-08-20,0.0
+1d4627c96f47a233dfff,fashion_childrens_clothes,Naive,2,2018-08-27,0.0
+1d4627c96f47a233dfff,fashion_childrens_clothes,Ridge,1,2018-08-20,0.11762902454943248
+1d4627c96f47a233dfff,fashion_childrens_clothes,Ridge,2,2018-08-27,0.12072279003682296
+1d4627c96f47a233dfff,fashion_childrens_clothes,Ridge + календарь,1,2018-08-20,0.13468767250333513
+1d4627c96f47a233dfff,fashion_childrens_clothes,Ridge + календарь,2,2018-08-27,0.1374927226784106
+1d4627c96f47a233dfff,fashion_male_clothing,Naive,1,2018-08-20,1.0
+1d4627c96f47a233dfff,fashion_male_clothing,Naive,2,2018-08-27,1.0
+1d4627c96f47a233dfff,fashion_male_clothing,Ridge,1,2018-08-20,1.9996828556878026
+1d4627c96f47a233dfff,fashion_male_clothing,Ridge,2,2018-08-27,1.2618552922027941
+1d4627c96f47a233dfff,fashion_male_clothing,Ridge + календарь,1,2018-08-20,2.750174625414688
+1d4627c96f47a233dfff,fashion_male_clothing,Ridge + календарь,2,2018-08-27,1.941092934209918
+1d4627c96f47a233dfff,fashion_shoes,Naive,1,2018-08-20,1.0
+1d4627c96f47a233dfff,fashion_shoes,Naive,2,2018-08-27,1.0
+1d4627c96f47a233dfff,fashion_shoes,Ridge,1,2018-08-20,2.0466021291597984
+1d4627c96f47a233dfff,fashion_shoes,Ridge,2,2018-08-27,2.1850958303813846
+1d4627c96f47a233dfff,fashion_shoes,Ridge + календарь,1,2018-08-20,1.4871194909370962
+1d4627c96f47a233dfff,fashion_shoes,Ridge + календарь,2,2018-08-27,1.590230096271797
+1d4627c96f47a233dfff,fashion_sport,Naive,1,2018-08-20,1.0
+1d4627c96f47a233dfff,fashion_sport,Naive,2,2018-08-27,1.0
+1d4627c96f47a233dfff,fashion_sport,Ridge,1,2018-08-20,0.24263347540209262
+1d4627c96f47a233dfff,fashion_sport,Ridge,2,2018-08-27,0.3282177881900794
+1d4627c96f47a233dfff,fashion_sport,Ridge + календарь,1,2018-08-20,0.36540907467229905
+1d4627c96f47a233dfff,fashion_sport,Ridge + календарь,2,2018-08-27,0.4515744102014776
+1d4627c96f47a233dfff,fashion_underwear_beach,Naive,1,2018-08-20,0.0
+1d4627c96f47a233dfff,fashion_underwear_beach,Naive,2,2018-08-27,0.0
+1d4627c96f47a233dfff,fashion_underwear_beach,Ridge,1,2018-08-20,1.323338916155358
+1d4627c96f47a233dfff,fashion_underwear_beach,Ridge,2,2018-08-27,1.4213570995171063
+1d4627c96f47a233dfff,fashion_underwear_beach,Ridge + календарь,1,2018-08-20,1.619464561620848
+1d4627c96f47a233dfff,fashion_underwear_beach,Ridge + календарь,2,2018-08-27,1.882883224108336
+1d4627c96f47a233dfff,fixed_telephony,Naive,1,2018-08-20,1.0
+1d4627c96f47a233dfff,fixed_telephony,Naive,2,2018-08-27,1.0
+1d4627c96f47a233dfff,fixed_telephony,Ridge,1,2018-08-20,2.413498674018144
+1d4627c96f47a233dfff,fixed_telephony,Ridge,2,2018-08-27,2.920213907532344
+1d4627c96f47a233dfff,fixed_telephony,Ridge + календарь,1,2018-08-20,1.8836273041476879
+1d4627c96f47a233dfff,fixed_telephony,Ridge + календарь,2,2018-08-27,2.353205228528329
+1d4627c96f47a233dfff,flowers,Naive,1,2018-08-20,0.0
+1d4627c96f47a233dfff,flowers,Naive,2,2018-08-27,0.0
+1d4627c96f47a233dfff,flowers,Ridge,1,2018-08-20,0.5764082871070523
+1d4627c96f47a233dfff,flowers,Ridge,2,2018-08-27,0.6976034718954421
+1d4627c96f47a233dfff,flowers,Ridge + календарь,1,2018-08-20,0.822980340685999
+1d4627c96f47a233dfff,flowers,Ridge + календарь,2,2018-08-27,0.9731495577216589
+1d4627c96f47a233dfff,food,Naive,1,2018-08-20,39.0
+1d4627c96f47a233dfff,food,Naive,2,2018-08-27,39.0
+1d4627c96f47a233dfff,food,Ridge,1,2018-08-20,33.41061490708655
+1d4627c96f47a233dfff,food,Ridge,2,2018-08-27,34.936503416043884
+1d4627c96f47a233dfff,food,Ridge + календарь,1,2018-08-20,34.402814948324924
+1d4627c96f47a233dfff,food,Ridge + календарь,2,2018-08-27,36.74852950097479
+1d4627c96f47a233dfff,food_drink,Naive,1,2018-08-20,3.0
+1d4627c96f47a233dfff,food_drink,Naive,2,2018-08-27,3.0
+1d4627c96f47a233dfff,food_drink,Ridge,1,2018-08-20,4.120069221746835
+1d4627c96f47a233dfff,food_drink,Ridge,2,2018-08-27,3.5773285868441644
+1d4627c96f47a233dfff,food_drink,Ridge + календарь,1,2018-08-20,3.5156436011127075
+1d4627c96f47a233dfff,food_drink,Ridge + календарь,2,2018-08-27,2.651902362685703
+1d4627c96f47a233dfff,furniture_bedroom,Naive,1,2018-08-20,5.0
+1d4627c96f47a233dfff,furniture_bedroom,Naive,2,2018-08-27,5.0
+1d4627c96f47a233dfff,furniture_bedroom,Ridge,1,2018-08-20,1.6944545448552009
+1d4627c96f47a233dfff,furniture_bedroom,Ridge,2,2018-08-27,2.1183415457134975
+1d4627c96f47a233dfff,furniture_bedroom,Ridge + календарь,1,2018-08-20,1.5087552280867154
+1d4627c96f47a233dfff,furniture_bedroom,Ridge + календарь,2,2018-08-27,1.7734870814705115
+1d4627c96f47a233dfff,furniture_decor,Naive,1,2018-08-20,124.0
+1d4627c96f47a233dfff,furniture_decor,Naive,2,2018-08-27,124.0
+1d4627c96f47a233dfff,furniture_decor,Ridge,1,2018-08-20,114.14726677279887
+1d4627c96f47a233dfff,furniture_decor,Ridge,2,2018-08-27,108.80282420239425
+1d4627c96f47a233dfff,furniture_decor,Ridge + календарь,1,2018-08-20,109.92336225832365
+1d4627c96f47a233dfff,furniture_decor,Ridge + календарь,2,2018-08-27,103.29416609711042
+1d4627c96f47a233dfff,furniture_living_room,Naive,1,2018-08-20,9.0
+1d4627c96f47a233dfff,furniture_living_room,Naive,2,2018-08-27,9.0
+1d4627c96f47a233dfff,furniture_living_room,Ridge,1,2018-08-20,8.061425301456074
+1d4627c96f47a233dfff,furniture_living_room,Ridge,2,2018-08-27,6.426602841369587
+1d4627c96f47a233dfff,furniture_living_room,Ridge + календарь,1,2018-08-20,8.493613940917783
+1d4627c96f47a233dfff,furniture_living_room,Ridge + календарь,2,2018-08-27,7.0043333845447755
+1d4627c96f47a233dfff,furniture_mattress_and_upholstery,Naive,1,2018-08-20,0.0
+1d4627c96f47a233dfff,furniture_mattress_and_upholstery,Naive,2,2018-08-27,0.0
+1d4627c96f47a233dfff,furniture_mattress_and_upholstery,Ridge,1,2018-08-20,0.30298567176409746
+1d4627c96f47a233dfff,furniture_mattress_and_upholstery,Ridge,2,2018-08-27,0.15889518391269541
+1d4627c96f47a233dfff,furniture_mattress_and_upholstery,Ridge + календарь,1,2018-08-20,0.2185166981349692
+1d4627c96f47a233dfff,furniture_mattress_and_upholstery,Ridge + календарь,2,2018-08-27,0.0798777045412083
+1d4627c96f47a233dfff,gaming_pc,Naive,1,2018-08-20,1.0
+1d4627c96f47a233dfff,gaming_pc,Naive,2,2018-08-27,1.0
+1d4627c96f47a233dfff,garden_tools,Naive,1,2018-08-20,41.0
+1d4627c96f47a233dfff,garden_tools,Naive,2,2018-08-27,41.0
+1d4627c96f47a233dfff,garden_tools,Ridge,1,2018-08-20,49.48487727272814
+1d4627c96f47a233dfff,garden_tools,Ridge,2,2018-08-27,48.944967854548295
+1d4627c96f47a233dfff,garden_tools,Ridge + календарь,1,2018-08-20,49.40971625514702
+1d4627c96f47a233dfff,garden_tools,Ridge + календарь,2,2018-08-27,49.67637896053815
+1d4627c96f47a233dfff,health_beauty,Naive,1,2018-08-20,235.0
+1d4627c96f47a233dfff,health_beauty,Naive,2,2018-08-27,235.0
+1d4627c96f47a233dfff,health_beauty,Ridge,1,2018-08-20,212.94074772653727
+1d4627c96f47a233dfff,health_beauty,Ridge,2,2018-08-27,208.6260654706127
+1d4627c96f47a233dfff,health_beauty,Ridge + календарь,1,2018-08-20,211.59140416512184
+1d4627c96f47a233dfff,health_beauty,Ridge + календарь,2,2018-08-27,207.08950786538583
+1d4627c96f47a233dfff,home_appliances,Naive,1,2018-08-20,26.0
+1d4627c96f47a233dfff,home_appliances,Naive,2,2018-08-27,26.0
+1d4627c96f47a233dfff,home_appliances,Ridge,1,2018-08-20,19.964279541955026
+1d4627c96f47a233dfff,home_appliances,Ridge,2,2018-08-27,19.443614888192613
+1d4627c96f47a233dfff,home_appliances,Ridge + календарь,1,2018-08-20,18.2505337723775
+1d4627c96f47a233dfff,home_appliances,Ridge + календарь,2,2018-08-27,17.04805443957345
+1d4627c96f47a233dfff,home_appliances_2,Naive,1,2018-08-20,6.0
+1d4627c96f47a233dfff,home_appliances_2,Naive,2,2018-08-27,6.0
+1d4627c96f47a233dfff,home_appliances_2,Ridge,1,2018-08-20,4.426089624210124
+1d4627c96f47a233dfff,home_appliances_2,Ridge,2,2018-08-27,4.454184958606982
+1d4627c96f47a233dfff,home_appliances_2,Ridge + календарь,1,2018-08-20,4.2822578616080555
+1d4627c96f47a233dfff,home_appliances_2,Ridge + календарь,2,2018-08-27,4.308799027483091
+1d4627c96f47a233dfff,home_comfort_2,Naive,1,2018-08-20,0.0
+1d4627c96f47a233dfff,home_comfort_2,Naive,2,2018-08-27,0.0
+1d4627c96f47a233dfff,home_comfort_2,Ridge,1,2018-08-20,0.3118942807646919
+1d4627c96f47a233dfff,home_comfort_2,Ridge,2,2018-08-27,0.3385926287006385
+1d4627c96f47a233dfff,home_comfort_2,Ridge + календарь,1,2018-08-20,0.34940045732308667
+1d4627c96f47a233dfff,home_comfort_2,Ridge + календарь,2,2018-08-27,0.449461161065086
+1d4627c96f47a233dfff,home_confort,Naive,1,2018-08-20,5.0
+1d4627c96f47a233dfff,home_confort,Naive,2,2018-08-27,5.0
+1d4627c96f47a233dfff,home_confort,Ridge,1,2018-08-20,5.4843403151472945
+1d4627c96f47a233dfff,home_confort,Ridge,2,2018-08-27,5.667285957174879
+1d4627c96f47a233dfff,home_confort,Ridge + календарь,1,2018-08-20,6.441912986588639
+1d4627c96f47a233dfff,home_confort,Ridge + календарь,2,2018-08-27,6.640566757819874
+1d4627c96f47a233dfff,home_construction,Naive,1,2018-08-20,10.0
+1d4627c96f47a233dfff,home_construction,Naive,2,2018-08-27,10.0
+1d4627c96f47a233dfff,home_construction,Ridge,1,2018-08-20,14.748186005721319
+1d4627c96f47a233dfff,home_construction,Ridge,2,2018-08-27,13.443171558933077
+1d4627c96f47a233dfff,home_construction,Ridge + календарь,1,2018-08-20,13.813925739882546
+1d4627c96f47a233dfff,home_construction,Ridge + календарь,2,2018-08-27,12.205178069401093
+1d4627c96f47a233dfff,housewares,Naive,1,2018-08-20,193.0
+1d4627c96f47a233dfff,housewares,Naive,2,2018-08-27,193.0
+1d4627c96f47a233dfff,housewares,Ridge,1,2018-08-20,163.82825028762542
+1d4627c96f47a233dfff,housewares,Ridge,2,2018-08-27,154.77618510853017
+1d4627c96f47a233dfff,housewares,Ridge + календарь,1,2018-08-20,160.0057853573049
+1d4627c96f47a233dfff,housewares,Ridge + календарь,2,2018-08-27,149.6332896530041
+1d4627c96f47a233dfff,industry_commerce_and_business,Naive,1,2018-08-20,2.0
+1d4627c96f47a233dfff,industry_commerce_and_business,Naive,2,2018-08-27,2.0
+1d4627c96f47a233dfff,industry_commerce_and_business,Ridge,1,2018-08-20,2.683884344272833
+1d4627c96f47a233dfff,industry_commerce_and_business,Ridge,2,2018-08-27,2.8962794644242895
+1d4627c96f47a233dfff,industry_commerce_and_business,Ridge + календарь,1,2018-08-20,1.7650326206335583
+1d4627c96f47a233dfff,industry_commerce_and_business,Ridge + календарь,2,2018-08-27,1.5567060610925378
+1d4627c96f47a233dfff,kitchen_dining_laundry_garden_furniture,Naive,1,2018-08-20,7.0
+1d4627c96f47a233dfff,kitchen_dining_laundry_garden_furniture,Naive,2,2018-08-27,7.0
+1d4627c96f47a233dfff,kitchen_dining_laundry_garden_furniture,Ridge,1,2018-08-20,4.6990248053067845
+1d4627c96f47a233dfff,kitchen_dining_laundry_garden_furniture,Ridge,2,2018-08-27,5.619134282709828
+1d4627c96f47a233dfff,kitchen_dining_laundry_garden_furniture,Ridge + календарь,1,2018-08-20,4.846099218129855
+1d4627c96f47a233dfff,kitchen_dining_laundry_garden_furniture,Ridge + календарь,2,2018-08-27,5.496751943509613
+1d4627c96f47a233dfff,la_cuisine,Naive,1,2018-08-20,0.0
+1d4627c96f47a233dfff,la_cuisine,Naive,2,2018-08-27,0.0
+1d4627c96f47a233dfff,la_cuisine,Ridge,1,2018-08-20,0.15457400747956346
+1d4627c96f47a233dfff,la_cuisine,Ridge,2,2018-08-27,0.16118537935588184
+1d4627c96f47a233dfff,la_cuisine,Ridge + календарь,1,2018-08-20,0.17516098996356833
+1d4627c96f47a233dfff,la_cuisine,Ridge + календарь,2,2018-08-27,0.1784508129520951
+1d4627c96f47a233dfff,luggage_accessories,Naive,1,2018-08-20,19.0
+1d4627c96f47a233dfff,luggage_accessories,Naive,2,2018-08-27,19.0
+1d4627c96f47a233dfff,luggage_accessories,Ridge,1,2018-08-20,15.84949509400353
+1d4627c96f47a233dfff,luggage_accessories,Ridge,2,2018-08-27,13.961394813241297
+1d4627c96f47a233dfff,luggage_accessories,Ridge + календарь,1,2018-08-20,14.942182335826054
+1d4627c96f47a233dfff,luggage_accessories,Ridge + календарь,2,2018-08-27,12.837845382205627
+1d4627c96f47a233dfff,market_place,Naive,1,2018-08-20,3.0
+1d4627c96f47a233dfff,market_place,Naive,2,2018-08-27,3.0
+1d4627c96f47a233dfff,market_place,Ridge,1,2018-08-20,3.1997464428089235
+1d4627c96f47a233dfff,market_place,Ridge,2,2018-08-27,3.2998650859500356
+1d4627c96f47a233dfff,market_place,Ridge + календарь,1,2018-08-20,2.686808884300303
+1d4627c96f47a233dfff,market_place,Ridge + календарь,2,2018-08-27,2.7166515828257585
+1d4627c96f47a233dfff,music,Naive,1,2018-08-20,2.0
+1d4627c96f47a233dfff,music,Naive,2,2018-08-27,2.0
+1d4627c96f47a233dfff,music,Ridge,1,2018-08-20,0.9428877580030944
+1d4627c96f47a233dfff,music,Ridge,2,2018-08-27,0.7933651343616577
+1d4627c96f47a233dfff,music,Ridge + календарь,1,2018-08-20,0.7612806327547976
+1d4627c96f47a233dfff,music,Ridge + календарь,2,2018-08-27,0.4947213037813288
+1d4627c96f47a233dfff,musical_instruments,Naive,1,2018-08-20,8.0
+1d4627c96f47a233dfff,musical_instruments,Naive,2,2018-08-27,8.0
+1d4627c96f47a233dfff,musical_instruments,Ridge,1,2018-08-20,12.056087779860107
+1d4627c96f47a233dfff,musical_instruments,Ridge,2,2018-08-27,8.324587406445115
+1d4627c96f47a233dfff,musical_instruments,Ridge + календарь,1,2018-08-20,10.91481709652588
+1d4627c96f47a233dfff,musical_instruments,Ridge + календарь,2,2018-08-27,7.697027292660264
+1d4627c96f47a233dfff,office_furniture,Naive,1,2018-08-20,5.0
+1d4627c96f47a233dfff,office_furniture,Naive,2,2018-08-27,5.0
+1d4627c96f47a233dfff,office_furniture,Ridge,1,2018-08-20,14.11523524845146
+1d4627c96f47a233dfff,office_furniture,Ridge,2,2018-08-27,16.553985358245633
+1d4627c96f47a233dfff,office_furniture,Ridge + календарь,1,2018-08-20,12.358510024892663
+1d4627c96f47a233dfff,office_furniture,Ridge + календарь,2,2018-08-27,14.939023315634355
+1d4627c96f47a233dfff,party_supplies,Naive,1,2018-08-20,4.0
+1d4627c96f47a233dfff,party_supplies,Naive,2,2018-08-27,4.0
+1d4627c96f47a233dfff,party_supplies,Ridge,1,2018-08-20,1.5731919155083642
+1d4627c96f47a233dfff,party_supplies,Ridge,2,2018-08-27,1.1436391258198189
+1d4627c96f47a233dfff,party_supplies,Ridge + календарь,1,2018-08-20,1.4457668891603417
+1d4627c96f47a233dfff,party_supplies,Ridge + календарь,2,2018-08-27,1.098481042789596
+1d4627c96f47a233dfff,perfumery,Naive,1,2018-08-20,51.0
+1d4627c96f47a233dfff,perfumery,Naive,2,2018-08-27,51.0
+1d4627c96f47a233dfff,perfumery,Ridge,1,2018-08-20,46.34644270431185
+1d4627c96f47a233dfff,perfumery,Ridge,2,2018-08-27,45.40839144982134
+1d4627c96f47a233dfff,perfumery,Ridge + календарь,1,2018-08-20,44.987554097636746
+1d4627c96f47a233dfff,perfumery,Ridge + календарь,2,2018-08-27,43.76322069478616
+1d4627c96f47a233dfff,pet_shop,Naive,1,2018-08-20,58.0
+1d4627c96f47a233dfff,pet_shop,Naive,2,2018-08-27,58.0
+1d4627c96f47a233dfff,pet_shop,Ridge,1,2018-08-20,51.21694588433776
+1d4627c96f47a233dfff,pet_shop,Ridge,2,2018-08-27,46.8439426400264
+1d4627c96f47a233dfff,pet_shop,Ridge + календарь,1,2018-08-20,49.44847614889109
+1d4627c96f47a233dfff,pet_shop,Ridge + календарь,2,2018-08-27,44.51777989041268
+1d4627c96f47a233dfff,portable_kitchen_appliances,Naive,1,2018-08-20,1.0
+1d4627c96f47a233dfff,portable_kitchen_appliances,Naive,2,2018-08-27,1.0
+1d4627c96f47a233dfff,security_and_services,Naive,1,2018-08-20,0.0
+1d4627c96f47a233dfff,security_and_services,Naive,2,2018-08-27,0.0
+1d4627c96f47a233dfff,signaling_and_security,Naive,1,2018-08-20,5.0
+1d4627c96f47a233dfff,signaling_and_security,Naive,2,2018-08-27,5.0
+1d4627c96f47a233dfff,signaling_and_security,Ridge,1,2018-08-20,4.916686372938983
+1d4627c96f47a233dfff,signaling_and_security,Ridge,2,2018-08-27,6.141973773532065
+1d4627c96f47a233dfff,signaling_and_security,Ridge + календарь,1,2018-08-20,4.7446718672592185
+1d4627c96f47a233dfff,signaling_and_security,Ridge + календарь,2,2018-08-27,5.580673371237988
+1d4627c96f47a233dfff,small_appliances,Naive,1,2018-08-20,6.0
+1d4627c96f47a233dfff,small_appliances,Naive,2,2018-08-27,6.0
+1d4627c96f47a233dfff,small_appliances,Ridge,1,2018-08-20,8.19711338467057
+1d4627c96f47a233dfff,small_appliances,Ridge,2,2018-08-27,8.471263091919463
+1d4627c96f47a233dfff,small_appliances,Ridge + календарь,1,2018-08-20,7.688910702940227
+1d4627c96f47a233dfff,small_appliances,Ridge + календарь,2,2018-08-27,7.785788709788244
+1d4627c96f47a233dfff,small_appliances_home_oven_and_coffee,Naive,1,2018-08-20,7.0
+1d4627c96f47a233dfff,small_appliances_home_oven_and_coffee,Naive,2,2018-08-27,7.0
+1d4627c96f47a233dfff,small_appliances_home_oven_and_coffee,Ridge,1,2018-08-20,4.96877784840899
+1d4627c96f47a233dfff,small_appliances_home_oven_and_coffee,Ridge,2,2018-08-27,4.246107197849061
+1d4627c96f47a233dfff,small_appliances_home_oven_and_coffee,Ridge + календарь,1,2018-08-20,4.209569943923415
+1d4627c96f47a233dfff,small_appliances_home_oven_and_coffee,Ridge + календарь,2,2018-08-27,3.2825505646575905
+1d4627c96f47a233dfff,sports_leisure,Naive,1,2018-08-20,149.0
+1d4627c96f47a233dfff,sports_leisure,Naive,2,2018-08-27,149.0
+1d4627c96f47a233dfff,sports_leisure,Ridge,1,2018-08-20,129.7637634857584
+1d4627c96f47a233dfff,sports_leisure,Ridge,2,2018-08-27,126.17525612337886
+1d4627c96f47a233dfff,sports_leisure,Ridge + календарь,1,2018-08-20,127.72616353365558
+1d4627c96f47a233dfff,sports_leisure,Ridge + календарь,2,2018-08-27,124.0520089769997
+1d4627c96f47a233dfff,stationery,Naive,1,2018-08-20,46.0
+1d4627c96f47a233dfff,stationery,Naive,2,2018-08-27,46.0
+1d4627c96f47a233dfff,stationery,Ridge,1,2018-08-20,44.73778821960642
+1d4627c96f47a233dfff,stationery,Ridge,2,2018-08-27,45.188601629152885
+1d4627c96f47a233dfff,stationery,Ridge + календарь,1,2018-08-20,44.294525079704485
+1d4627c96f47a233dfff,stationery,Ridge + календарь,2,2018-08-27,45.15142860580947
+1d4627c96f47a233dfff,tablets_printing_image,Naive,1,2018-08-20,0.0
+1d4627c96f47a233dfff,tablets_printing_image,Naive,2,2018-08-27,0.0
+1d4627c96f47a233dfff,tablets_printing_image,Ridge,1,2018-08-20,0.43915559510490665
+1d4627c96f47a233dfff,tablets_printing_image,Ridge,2,2018-08-27,0.5670504378631025
+1d4627c96f47a233dfff,tablets_printing_image,Ridge + календарь,1,2018-08-20,0.23096300418356663
+1d4627c96f47a233dfff,tablets_printing_image,Ridge + календарь,2,2018-08-27,0.2923789670104956
+1d4627c96f47a233dfff,telephony,Naive,1,2018-08-20,63.0
+1d4627c96f47a233dfff,telephony,Naive,2,2018-08-27,63.0
+1d4627c96f47a233dfff,telephony,Ridge,1,2018-08-20,64.16373069772594
+1d4627c96f47a233dfff,telephony,Ridge,2,2018-08-27,63.8801325463916
+1d4627c96f47a233dfff,telephony,Ridge + календарь,1,2018-08-20,55.44238960194699
+1d4627c96f47a233dfff,telephony,Ridge + календарь,2,2018-08-27,54.84190399468579
+1d4627c96f47a233dfff,toys,Naive,1,2018-08-20,45.0
+1d4627c96f47a233dfff,toys,Naive,2,2018-08-27,45.0
+1d4627c96f47a233dfff,toys,Ridge,1,2018-08-20,47.58077182592975
+1d4627c96f47a233dfff,toys,Ridge,2,2018-08-27,48.30397564040798
+1d4627c96f47a233dfff,toys,Ridge + календарь,1,2018-08-20,51.413032468125365
+1d4627c96f47a233dfff,toys,Ridge + календарь,2,2018-08-27,55.21316308261983
+1d4627c96f47a233dfff,uncategorized,Naive,1,2018-08-20,9.0
+1d4627c96f47a233dfff,uncategorized,Naive,2,2018-08-27,9.0
+1d4627c96f47a233dfff,uncategorized,Ridge,1,2018-08-20,12.839790551154483
+1d4627c96f47a233dfff,uncategorized,Ridge,2,2018-08-27,13.047305265857528
+1d4627c96f47a233dfff,uncategorized,Ridge + календарь,1,2018-08-20,12.582716332117094
+1d4627c96f47a233dfff,uncategorized,Ridge + календарь,2,2018-08-27,13.181226227240025
+1d4627c96f47a233dfff,watches_gifts,Naive,1,2018-08-20,113.0
+1d4627c96f47a233dfff,watches_gifts,Naive,2,2018-08-27,113.0
+1d4627c96f47a233dfff,watches_gifts,Ridge,1,2018-08-20,112.77087449627146
+1d4627c96f47a233dfff,watches_gifts,Ridge,2,2018-08-27,110.09536883507677
+1d4627c96f47a233dfff,watches_gifts,Ridge + календарь,1,2018-08-20,112.36451914102489
+1d4627c96f47a233dfff,watches_gifts,Ridge + календарь,2,2018-08-27,110.55988368254972

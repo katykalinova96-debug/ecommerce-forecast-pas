@@ -1,0 +1,5 @@
+﻿scenario,model,MAE,RMSE,WAPE_percent
+консервативная граница,Naive (last week),224.917,310.27,13.08
+консервативная граница,Ridge (lags + calendar),223.637,257.905,13.006
+исходная граница,Naive (last week),285.417,394.561,16.629
+исходная граница,Ridge (lags + calendar),248.539,303.206,14.48
